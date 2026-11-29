@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Gemini NavPilot",
-  "version": "1.0",
-  "description": "Navigate between User Questions in Gemini chat，一键回到顶部/底部 & 轻松在用户提问节点之间跳转。",
+  "version": "1.1.0",
+  "description": "Navigate between User Questions in Gemini chat，一键回到顶部 & 轻松在用户提问节点之间跳转。",
   "content_scripts": [
     {
       "matches": [
